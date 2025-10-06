@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Uroš Čarapić",
+    "team": "Borac Mozzart",
+    "position": "SG",
+    "price": 50,
+    "potential": 85,
+    "played": true,
+    "captain": true
+  },
+  {
+    "name": "Nikola Manojlović",
+    "team": "Borac Mozzart",
+    "position": "SG",
+    "price": 48,
+    "potential": 82,
+    "played": true,
+    "captain": false
+  },
+  {
+    "name": "Pavle Nikolić",
+    "team": "Borac Mozzart",
+    "position": "SF",
+    "price": 45,
+    "potential": 80,
+    "played": true,
+    "captain": false
+  },
+  {
+    "name": "Đorđe Ćurčić",
+    "team": "Borac Mozzart",
+    "position": "SG",
+    "price": 42,
+    "potential": 78,
+    "played": true,
+    "captain": false
+  },
+  {
+    "name": "Petar Radović",
+    "team": "Borac Mozzart",
+    "position": "PG",
+    "price": 40,
+    "potential": 75,
+    "played": true,
+    "captain": false
+  },
+  {
+    "name": "Aleksandar Krunić",
+    "team": "Borac Mozzart",
+    "position": "SG",
+    "price": 38,
+    "potential": 73,
+    "played": true,
+    "captain": false
+  },
+  {
+    "name": "Marko Jošilo",
+    "team": "Borac Mozzart",
+    "position": "SF",
+    "price": 47,
+    "potential": 84,
+    "played": true,
+    "captain": false
+  },
+  {
+    "name": "Stefan Fundić",
+    "team": "Borac Mozzart",
+    "position": "PF",
+    "price": 46,
+    "potential": 82,
+    "played": true,
+    "captain": false
+  },
+  {
+    "name": "Aleksa Uskoković",
+    "team": "Borac Mozzart",
+    "position": "PG",
+    "price": 49,
+    "potential": 83,
+    "played": true,
+    "captain": false
+  },
+  {
+    "name": "Žiga Dimec",
+    "team": "Borac Mozzart",
+    "position": "C",
+    "price": 50,
+    "potential": 85,
+    "played": true,
+    "captain": false
+  },
+  {
+    "name": "Bradley Ezewiro",
+    "team": "Borac Mozzart",
+    "position": "C",
+    "price": 48,
+    "potential": 82,
+    "played": true,
+    "captain": false
+  }
+]
